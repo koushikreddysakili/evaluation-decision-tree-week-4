@@ -1,0 +1,22 @@
+WEEK 4 – DATASET SPLIT SUMMARY
+
+WINE DATASET INFORMATION
+------------------------
+Total samples: 178
+Total features: 13
+Training samples: 142
+Testing samples: 36
+
+CLASS DISTRIBUTION
+------------------
+Original: [59 71 48]
+Training: [47 57 38]
+Testing: [12 14 10]
+
+OBSERVATION
+-----------
+The Wine dataset contains 178 samples and 13 features.
+
+The dataset was divided into 80% training data and 20% testing data using stratified sampling.
+
+Stratification maintained the approximate class distribution in both training and testing datasets.
